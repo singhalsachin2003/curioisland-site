@@ -148,6 +148,10 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:14px}
 .foot a:hover{color:var(--sky)}
 footer p{margin:0 0 8px;max-width:62em}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.soon{scroll-margin-top:90px}
+.qrcard{display:none;align-items:center;gap:14px;margin-top:18px;background:#fff;color:#16201B;border-radius:16px;padding:10px 18px 10px 10px;text-decoration:none;font:700 13px/1.35 var(--sans);width:max-content}
+.qrcard img{width:92px;height:92px;display:block}
+@media (min-width:900px){.qrcard{display:flex}}
 </style>
 </head>
 <body>
@@ -181,7 +185,8 @@ footer p{margin:0 0 8px;max-width:62em}
         <a class="btn btn-ghost" href="https://apps.apple.com/app/id6838385970">Download on the App Store</a>
         <a class="btn btn-ghost" href="mailto:support@groundlearn.com?subject=Tell%20me%20when%20Curio%20Island%20launches">Tell me when Android launches</a>
       </div>
-      <p class="soon">Free on iPhone and iPad, and free to play in any browser with no sign-up. The Android app is in testing and coming soon to Google Play.</p>
+      <p class="soon" id="android">Free on iPhone and iPad, and free to play in any browser with no sign-up. The Android app is in testing and coming soon to Google Play.</p>
+      <a class="qrcard" href="https://groundlearn.com/get/curio-island/"><img src="/img/qr-get.svg" width="92" height="92" alt="QR code: scan to download Curio Island on iPhone or Android"><span>Scan to download<br>on iPhone or Android</span></a>
     </div>
     <div class="phone"><img src="/img/1-hub.webp" width="540" height="1080" alt="The Curio Island hub: a 3D island with labs for colour, chemistry, physics, maths and biology"></div>
   </div>
@@ -316,6 +321,9 @@ footer p{margin:0 0 8px;max-width:62em}
     <ul class="foot">
       <li><a href="https://groundlearn.com/">GroundLearn</a></li>
       <li><a href="https://apps.apple.com/app/id6838385970">App Store</a></li>
+      <li><a href="https://cornerstone.groundlearn.com/">Cornerstone</a></li>
+      <li><a href="https://otclearn.groundlearn.com/">OTC Learn</a></li>
+      <li><a href="https://logicubed.groundlearn.com/">LogiCubed</a></li>
       <li><a href="https://groundlearn.com/curio/privacy/">Curio Island privacy</a></li>
       <li><a href="https://www.youtube.com/@GroundLearn">GroundLearn on YouTube</a></li>
       <li><a href="mailto:support@groundlearn.com">Contact</a></li>
