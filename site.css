@@ -2,6 +2,7 @@
  * paper: oklch(98% 0.014 85) · accent: oklch(82.1% 0.164 77) · display: Bricolage · body: Lexend · hero: Stage · nav: edge-aligned · footer: mast · signature: three real app screens standing on the hero's floor, straight, cut by the edge
  * axes: light/grotesk-heavy/warm · posture: Full palette (field sky, signal sun, seal the three age bands, ink navy) · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · reworded the overlapping, bottom-cut and side-cropped screenshots (hero trio, band shots and the phone rail) to whole screenshots side by side at their own aspect ratio · the overlap and the 9:16 cover crop hid parts of every screen */
+/* Hallmark · reworded the single phone in each age band to two, and the long blurbs under the age bands, Sheru, the figures and the family cards to one short line each · the page was mostly text; headings, links and the privacy and parent-gate facts are unchanged. Also corrected the FAQ age "Four to twelve" to "Ages 4 to 10 and up" and dropped the claim that an extra ad can earn a hint or bonus coins, since the app's rewarded ads are for hearts only */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V3 · weakest: V, the brand is kept so the palette and faces cannot vary; the shape does the varying (stage hero, statement, rows, split, figures, rail, band, mast), none of them the old three-card grid */
 /* Hallmark · waive 49b · five inline links inside sentences (FAQ answers, the closing paragraph) wrap with their sentence at 320px · a nowrap on a 45-character link in prose would push it past the 288px column */
 /* Hallmark · reworded "Plenty to discover, and reasons to come back." to the line under the head "What's inside" · 54 names the eyebrow "What's inside", so the plain label became the heading and the old heading is its lead */
@@ -119,13 +120,13 @@ a { color: inherit; }
 .band ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-xs); color: var(--color-ink-2); font-size: var(--text-md); max-width: 46ch; }
 .band li { padding-left: var(--space-lg); position: relative; }
 .band li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: var(--space-sm); height: var(--space-2xs); border-radius: var(--radius-pill); background: var(--band); }
-.band__shot { background: var(--band); border-radius: var(--radius-card); display: flex; justify-content: center; align-items: center; padding: var(--space-xl); }
-.band__shot img { width: min(60%, 18rem); height: auto; border-radius: var(--space-lg); outline: 1px solid color-mix(in oklab, var(--color-ink) 18%, transparent); outline-offset: -1px; }
+.band__shot { background: var(--band); border-radius: var(--radius-card); display: flex; justify-content: center; align-items: center; gap: var(--space-sm); padding: var(--space-xl); }
+.band__shot img { flex: 1 1 0; min-width: 0; width: 100%; max-width: 13rem; height: auto; border-radius: var(--space-lg); outline: 1px solid color-mix(in oklab, var(--color-ink) 18%, transparent); outline-offset: -1px; }
 .band--explorer { --band: var(--color-band-explorer); --on-band: var(--color-on-band-explorer); }
 .band--tinkerer { --band: var(--color-band-tinkerer); --on-band: var(--color-on-band-tinkerer); }
 .band--inventor { --band: var(--color-band-inventor); --on-band: var(--color-on-band-inventor); }
 .bands + .actions { margin-top: var(--space-2xl); }
-@media (max-width: 60rem) { .band { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } .band__shot { order: 2; } .band__shot img { width: min(55%, 16rem); } }
+@media (max-width: 60rem) { .band { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } .band__shot { order: 2; } .band__shot img { max-width: 11rem; } }
 
 /* sheru: split */
 .sheru { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); column-gap: var(--space-3xl); align-items: center; }
