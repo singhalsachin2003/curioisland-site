@@ -212,3 +212,13 @@ a { color: inherit; }
 /* Hero film: one looping clip in place of the three screens. */
 .hero__shots .loopcard { position: relative; width: min(100%, 440px); aspect-ratio: 4 / 5; border-radius: var(--space-xl); overflow: hidden; background: #2aa3d8; outline: 1px solid color-mix(in oklab, var(--color-ink) 18%, transparent); outline-offset: -1px; }
 .hero__shots .loopcard video { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Motion below the hero. CSS only; off under reduced motion, and without animation-timeline the page stays still. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @keyframes gl-reveal { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+    @keyframes gl-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    main .section .container > *, main .close .container > * { animation: gl-reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 260px; }
+    body::before { content: ""; position: fixed; inset: 0 0 auto 0; height: 4px; z-index: 60; background: #f59e0b; transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; animation: gl-progress linear both; animation-timeline: scroll(root block); }
+  }
+}
