@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Curio Island: science and maths labs for kids | GroundLearn</title>
 <meta name="description" content="A 3D island of 50+ hands-on science and maths labs for kids aged 4 to 10+, in English and Hindi, with Sheru the lion as your guide. Free on Android, iPhone and iPad, and in your browser.">
@@ -58,9 +58,7 @@
       </div>
     </div>
     <div class="hero__shots" data-kind="product">
-      <img src="img/2-molecules.webp" width="540" height="1080" alt="" fetchpriority="high">
-      <img src="img/1-hub.webp" width="540" height="1080" alt="The Curio Island hub: a 3D island with labs for colour, chemistry, physics, maths and biology" fetchpriority="high">
-      <img src="img/3-explorer.webp" width="540" height="1080" alt="">
+      <div class="loopcard" aria-hidden="true"><video muted loop playsinline preload="none" width="720" height="900" poster="/loops/curio-poster.webp" data-src="/loops/curio.mp4"></video></div>
     </div>
   </div>
 </section>
@@ -236,5 +234,6 @@
 </footer>
 <script defer src="play-cta.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
+<script defer src="/loop.js"></script>
 </body>
 </html>

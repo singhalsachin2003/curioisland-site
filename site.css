@@ -208,3 +208,7 @@ a { color: inherit; }
 @media (max-width: 60rem) { .foot ul { gap: 0 var(--space-lg); } }
 
 @media (max-width: 60rem) { .statement { padding-top: var(--section-gap-s); } }
+
+/* Hero film: one looping clip in place of the three screens. */
+.hero__shots .loopcard { position: relative; width: min(100%, 440px); aspect-ratio: 4 / 5; border-radius: var(--space-xl); overflow: hidden; background: #2aa3d8; outline: 1px solid color-mix(in oklab, var(--color-ink) 18%, transparent); outline-offset: -1px; }
+.hero__shots .loopcard video { display: block; width: 100%; height: 100%; object-fit: cover; }
